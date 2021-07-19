@@ -59,3 +59,5 @@ When creating your own printing profile the following settings are important:
 | Build plate adheasion extruder      | Extruder 1      | We don´t want to paint the adheasion lines.   |
 
 **Important**: if you change some values in your profile you need to copy this values to all of your extruders by right clicking on the property and selecting *copy value to all exruders*. Do this for every value you changed. The option *copy all changed values to all extruders* seems to be broken right now. 
+
+> **Please Help:** If you find better settings please share your findings by opening a thread under discussions.

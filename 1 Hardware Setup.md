@@ -48,7 +48,9 @@ To reduce stress on the bowden cable it is adviced to place the rack as far left
 **Important:** when mounting the racket you need make sure that a pen sitting in the pen holder can be easily slided in and out of the individual rack holders! If it doesn´t fit perfectly just slightly unscrew the rack and reposition it until it fits.
 
 ![](Images/penPos1B.jpg)
-*First pen position*
+*first pen position*
 
 ![](Images/penPosLast.jpg)
-*First pen position*
+*last pen position*
+
+> **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request.
