@@ -11,11 +11,13 @@ In sort you do the following:
 Import some multi color model into Cura. [This](https://www.thingiverse.com/thing:2725110) would be a suitable test model. Multi color models consits of multiple STL files.
 
 ![](Images/MultiModel.PNG)
+
 *multi color model imported into Cura*
 
 Right click on each STL and assign an extruder for it. The extruder numbers corespond to the numbers printed on the pen rack. Extruder 1 means: don´t paint this part. Use this one for white parts. Put the printed end cap on the pens which correspond to your selected extruders and put them on the pen rack.
 
 ![](Images/SelectExtruder.PNG)
+
 *selecting an extruder/pen for the model part*
 
 After you have done this for all part select all part, right click and select *merge models*. This will combine all models to one big model but keep your extruder selections intact.
@@ -23,6 +25,7 @@ After you have done this for all part select all part, right click and select *m
 After slicing you can recheck your extruder assigments in the preview mode by toogling the visible extruder checkboxes.
 
 ![](Images/PreviewPrint.PNG)
+
 *checking the extruder assignments*
 
 After slicing and checking you can print your g-code file as you would normaly do.

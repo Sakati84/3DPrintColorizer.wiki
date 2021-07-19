@@ -8,34 +8,41 @@ For working with 6 colors you need to print 6 pen caps, the pen rack, the pen ho
 For the pen holder part you can choose between a variant for Sharpies only and one for Sharpies, Amazon Basic Markers and Shuttle Art Markers. The later one is a litte bit lose for Sharpies so it´s adviced to use the first one if you only want to use Sharpie markers.
 
 ![](Images/PartOrientation.PNG)
+
 *recommended printing orientations*
 
 ## Preparing the pens
 To prepare the sharpies for printing, place the end cap on the back of the pen. The cap should hold the pen tightly and don´t slip of easily.
 
 ![](Images/PenCap.jpg)
+
 *pen with end cap*
 
 ## Mounting the pen holder
 You need to mount the pen holder to your extruder head first. To do so you need to unscrew the 2 screws shown in the picture.
 
 ![](Images/Setup1.jpg)
+
 *location of the screws*
 
 Now put the mounting part in place and screw everything back in. After that You can mount the pen holder to the mounting part with 3 M2 screws.
 
 ![](Images/Setup2.jpg)
+
 *mounted pen arm*
 
 ![](Images/Setup3.jpg)
+
 *mounted pen holder*
 
 Make sure the pen can slide in and out of the holder easily. If not you may need to sand down the piece a bit.
 
 ![](Images/Setup4.jpg)
+
 *pen in  pen holder*
 
 ![](Images/Setup5.jpg)
+
 *pen in  pen holder*
 
 ## Mounting the pen rack
@@ -43,14 +50,17 @@ The pen rack needs to be mounted to the upper t-slot profile of your printer. If
 To reduce stress on the bowden cable it is adviced to place the rack as far left as possible. 
 
 ![](Images/PenRack.jpg)
+
 *monted pen rack*
 
 **Important:** when mounting the racket you need make sure that a pen sitting in the pen holder can be easily slided in and out of the individual rack holders! If it doesn´t fit perfectly just slightly unscrew the rack and reposition it until it fits.
 
 ![](Images/penPos1B.jpg)
+
 *first pen position*
 
 ![](Images/penPosLast.jpg)
+
 *last pen position*
 
 > **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request.
