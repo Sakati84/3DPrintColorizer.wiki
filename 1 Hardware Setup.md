@@ -9,17 +9,46 @@ For the pen holder part you can choose between a variant for Sharpies only and o
 
 ![](Images/PartOrientation.PNG)
 *recommended printing orientations*
+
 ## Preparing the pens
 To prepare the sharpies for printing, place the end cap on the back of the pen. The cap should hold the pen tightly and don´t slip of easily.
-[Image]
-## Mounting the parts
+
+![](Images/PenCap.jpg)
+*pen with end cap*
+
+## Mounting the pen holder
 You need to mount the pen holder to your extruder head first. To do so you need to unscrew the 2 screws shown in the picture.
-[Image]
+
+![](Images/Setup1.jpg)
+*location of the screws*
+
 Now put the mounting part in place and screw everything back in. After that You can mount the pen holder to the mounting part with 3 M2 screws.
-[Image]
+
+![](Images/Setup2.jpg)
+*mounted pen arm*
+
+![](Images/Setup3.jpg)
+*mounted pen holder*
+
+Make sure the pen can slide in and out of the holder easily. If not you may need to sand down the piece a bit.
+
+![](Images/Setup4.jpg)
+*pen in  pen holder*
+
+![](Images/Setup5.jpg)
+*pen in  pen holder*
+
+## Mounting the pen rack
 The pen rack needs to be mounted to the upper t-slot profile of your printer. If you have an Ender 3 you should have 2 spare screws and corrosponding t nuts you can use for that.
 To reduce stress on the bowden cable it is adviced to place the rack as far left as possible. 
-[Image]
+
+![](Images/PenRack.jpg)
+*monted pen rack*
 
 **Important:** when mounting the racket you need make sure that a pen sitting in the pen holder can be easily slided in and out of the individual rack holders! If it doesn´t fit perfectly just slightly unscrew the rack and reposition it until it fits.
-[Image]
+
+![](Images/penPos1B.jpg)
+*First pen position*
+
+![](Images/penPosLast.jpg)
+*First pen position*
