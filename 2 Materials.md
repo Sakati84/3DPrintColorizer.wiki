@@ -1,6 +1,6 @@
 # Materials
-## Recommended permanet markers
-For compability reasons the 3D print colorizer system is primarily designed for Sharpie markers.
+## Recommended permanent markers
+For compatibility reasons the 3D print colorizer system is primarily designed for Sharpie markers.
 
 ![](Images/Sharpies12.PNG)
 
@@ -10,14 +10,14 @@ For compability reasons the 3D print colorizer system is primarily designed for 
 
 [24 Sharpie Markers*](https://www.amazon.com/gp/product/B000GOZYRO/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B000GOZYRO&linkCode=as2&tag=sakati-20&linkId=bbdc1eea01ee6441308ae8b559af8c09)
 
-When printing the right pen holder you can also use cheaper Shuttle Art or Amazon Basics Markers. Unfortuantly they seem to be unavaiable in the US right now. You can also try other Sharpie-like markers. 
+When printing the right pen holder you can also use cheaper Shuttle Art or Amazon Basics Markers. Unfortunately they seem to be unavailable in the US right now. You can also try other Sharpie-like markers. 
 
 ## Recommended filament
-For printing a transparent or better translucent filament is recommended. You don´t need to spend a lot of money here. The pricier filaments are generally more clear but this is not what we are looking for. After trying out diffrent vendors the Amazon Basics PLA gave the best results for me.
+For printing a transparent or better translucent filament is recommended. You don´t need to spend a lot of money here. The pricier filaments are generally more clear but this is not what we are looking for. After trying out different vendors the Amazon Basics PLA gave the best results for me.
 
 ![](Images/AmazonPLA.PNG)
 
-[Amazon Basics PLA](https://www.amazon.com/gp/product/B07SZLZG3L/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07SZLZG3L&linkCode=as2&tag=sakati-20&linkId=c7e7bd482a7d470557aa6a22c3dbed91)
+[Amazon Basics transparent PLA*](https://www.amazon.com/gp/product/B07SZLZG3L/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07SZLZG3L&linkCode=as2&tag=sakati-20&linkId=c7e7bd482a7d470557aa6a22c3dbed91)
 
 > **Affilate Links:** all the links here are affilate links. Buying something though the links help supporting the project.
 
