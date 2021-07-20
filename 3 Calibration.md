@@ -20,7 +20,7 @@ Write down the X, Y and Z coordinates. You need them later on when configuring t
 Now we need to figure out the position of the first pen in the rack. 
 To do this **turn ON** your printer and **home all axis**. Put a pen with the printed end cap inside the pen holder. After that use your printers menu to move the pen to the position shown in the image.
 
-![](Images/PenPos-1.jpg)  
+![](Images/PenPosA.jpg)  
 *first pen position*
 
 Write down the X and Z coordinates. You need them later on when configuring the software.
