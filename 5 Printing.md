@@ -26,3 +26,6 @@ After slicing you can recheck your extruder assignments in the preview mode by t
 *checking the extruder assignments*
 
 After slicing and checking you can print your g-code file as you would normally do.
+
+---
+[//]: <> (<a href="https://www.buymeacoffee.com/sakati" target="_blank"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy Me A Coffee" width="150" height="40" ></a>)
