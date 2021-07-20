@@ -21,4 +21,4 @@ For printing a transparent or better translucent filament is recommended. You do
 
 > **Affiliate Links:** all the links here are affiliate links. Buying something though the links help supporting the project.
 
-> **Please Help:** I could only test out so many markers and filaments. If you find other or better markers or filaments please add them to this page or add a thread under discussion.
+> **Please Help:** I could only test out so many markers and filaments. If you find other or better markers or filaments please add them to this page, add a thread under discussion or contact my via 3dprintcolorizer@gmail.com.

@@ -53,4 +53,10 @@ To reduce stress on the bowden cable it is advised to place the rack as far left
 ![](Images/penPosLast.jpg)  
 *last pen position*
 
-> **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request.
+## Tune Z-axis speed
+When changing the pens the printhead needs to do a lot of Z-travel. Far more than it would normally do. To greatly speed up the printing/painting process it´s therefore advised to increase your printers Z-axis speed. For an Ender 3 this is done under *Control->Motion->Velocity->Vmax Z*. I did dozens of prints with the speed set to *25*. Higher speeds may very well also be possible but do this at your own risk. 
+
+![](Images/VmaxZ.jpg)  
+*Vmax Z set to 25*
+
+> **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request or contact my via 3dprintcolorizer@gmail.com.
