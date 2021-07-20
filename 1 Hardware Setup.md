@@ -1,11 +1,11 @@
 # Hardware setup
 
 ## Printing the parts
-First print the STL files located in the *Hardware* folder. Right now only the files for an Ender 3 (or similar Ender 3 clone) are provided. It´s advised to print all the files with a brim so they are perfectly flat and don´t topple over while printing.
+First print the STL files located in the [Hardware folder](https://github.com/Sakati84/3DPrintColorizer/tree/main/Hardware). Right now only the files for an Ender 3 (or similar Ender 3 clone) are provided. It´s advised to print all the files with a brim so they are perfectly flat and don´t topple over while printing.
 
 For working with 6 colors you need to print 6 pen caps, the pen rack, the pen holder arm and one of the pen holders.
 
-For the pen holder part you can choose between a variant for Sharpies only and one for Sharpies, Amazon Basic Markers and Shuttle Art Markers. The later one is a little bit lose for Sharpies so it´s advised to use the first one if you only want to use Sharpie markers.
+For the pen holder part you can choose between a variant for Sharpies only and one for Sharpies, Amazon Basics Markers and Shuttle Art Markers. The later one is a little bit lose for Sharpies so it´s advised to use the first one if you only want to use Sharpie markers.
 
 ![](Images/PartOrientation.PNG)  
 *recommended printing orientations*
@@ -22,7 +22,7 @@ You need to mount the pen holder to your extruder head first. To do so you need 
 ![](Images/Setup1.jpg)  
 *location of the screws*
 
-Now put the mounting part in place and screw everything back in. After that You can mount the pen holder to the mounting part with 3 M2 screws.
+Now put the mounting part in place and screw everything back in. After that you can mount the pen holder to the mounting arm with 3 M2 screws.
 
 ![](Images/Setup2.jpg)  
 *mounted pen arm*

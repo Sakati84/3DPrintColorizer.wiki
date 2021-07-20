@@ -18,7 +18,7 @@ Right click on each STL and assign an extruder for it. The extruder numbers corr
 ![](Images/SelectExtruder.PNG)  
 *selecting an extruder/pen for the model part*
 
-After you have done this for all part select all part, right click and select *merge models*. This will combine all models to one big model but keep your extruder selections intact.
+After you have done this for all parts select all part, right click and select *merge models*. This will combine all models to one big model but keep your extruder selections intact.
 
 After slicing you can recheck your extruder assignments in the preview mode by toggling the visible extruder checkboxes.
 
