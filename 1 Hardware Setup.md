@@ -1,13 +1,13 @@
 # Hardware setup
 
 ## Printing the parts
-First print the STL files located in the *Hardware* folder. Right now only the files for an Ender 3 (or similar Ender 3 clone) are provided. It´s adviced to print all the files with a brim so they are perfectly flat and don´t topple over while printing.
+First print the STL files located in the *Hardware* folder. Right now only the files for an Ender 3 (or similar Ender 3 clone) are provided. It´s advised to print all the files with a brim so they are perfectly flat and don´t topple over while printing.
 
 For working with 6 colors you need to print 6 pen caps, the pen rack, the pen holder arm and one of the pen holders.
 
-For the pen holder part you can choose between a variant for Sharpies only and one for Sharpies, Amazon Basic Markers and Shuttle Art Markers. The later one is a litte bit lose for Sharpies so it´s adviced to use the first one if you only want to use Sharpie markers.
+For the pen holder part you can choose between a variant for Sharpies only and one for Sharpies, Amazon Basic Markers and Shuttle Art Markers. The later one is a little bit lose for Sharpies so it´s advised to use the first one if you only want to use Sharpie markers.
 
-![](Images/PartOrientation.PNG)  s
+![](Images/PartOrientation.PNG)  
 *recommended printing orientations*
 
 ## Preparing the pens
@@ -32,21 +32,20 @@ Now put the mounting part in place and screw everything back in. After that You 
 
 Make sure the pen can slide in and out of the holder easily. If not you may need to sand down the piece a bit.
 
-![](Images/Setup4.jpg)
+![](Images/Setup4.jpg)  
+*pen in  pen holder*
 
-*pen in  pen holder*  
-![](Images/Setup5.jpg)
-
+![](Images/Setup5.jpg)  
 *pen in  pen holder*
 
 ## Mounting the pen rack
-The pen rack needs to be mounted to the upper t-slot profile of your printer. If you have an Ender 3 you should have 2 spare screws and corrosponding t nuts you can use for that.
-To reduce stress on the bowden cable it is adviced to place the rack as far left as possible. 
+The pen rack needs to be mounted to the upper t-slot profile of your printer. If you have an Ender 3 you should have 2 spare screws and corresponding t nuts you can use for that.
+To reduce stress on the bowden cable it is advised to place the rack as far left as possible. 
 
 ![](Images/PenRack.jpg)  
 *monted pen rack*
 
-**Important:** when mounting the racket you need make sure that a pen sitting in the pen holder can be easily slided in and out of the individual rack holders! If it doesn´t fit perfectly just slightly unscrew the rack and reposition it until it fits.
+**Important:** when mounting the racket you need make sure that a pen sitting in the pen holder can be easily sliced in and out of the individual rack holders! If it doesn't fit perfectly just slightly unscrew the rack and reposition it until it fits.
 
 ![](Images/penPos1B.jpg)  
 *first pen position*

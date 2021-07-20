@@ -19,6 +19,6 @@ For printing a transparent or better translucent filament is recommended. You do
 
 [Amazon Basics transparent PLA*](https://www.amazon.com/gp/product/B07SZLZG3L/ref=as_li_tl?ie=UTF8&camp=1789&creative=9325&creativeASIN=B07SZLZG3L&linkCode=as2&tag=sakati-20&linkId=c7e7bd482a7d470557aa6a22c3dbed91)
 
-> **Affilate Links:** all the links here are affilate links. Buying something though the links help supporting the project.
+> **Affiliate Links:** all the links here are affiliate links. Buying something though the links help supporting the project.
 
 > **Please Help:** I could only test out so many markers and filaments. If you find other or better markers or filaments please add them to this page or add a thread under discussion.
