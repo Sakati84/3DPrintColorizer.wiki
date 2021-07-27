@@ -59,4 +59,4 @@ When changing the pens the printhead needs to do a lot of Z-travel. Far more tha
 ![](Images/VmaxZ.jpg)  
 *Vmax Z set to 25*
 
-> **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request or contact my via 3dprintcolorizer@gmail.com.
+> **Please Help:** Right now the parts are designed for an Ender 3 printer but adapting it to other printers should be fairly easy. If you design a different pen arm or rack for your printer please share your design by opening a pull request, contact my via 3dprintcolorizer@gmail.com or do a remix on the [Thingiverse page](https://www.thingiverse.com/thing:4918256).
