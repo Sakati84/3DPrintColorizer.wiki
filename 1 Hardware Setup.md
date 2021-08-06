@@ -8,9 +8,6 @@ For an **Ender 3** you have to print a pen holder and a arm for your specific En
 
 For a **non Ender 3 printer** you need to print a BLTouch mount as the pen holder arm and a pen holder from the [Hardware folder](https://github.com/Sakati84/3DPrintColorizer/tree/main/Hardware/BLTouchPenHolder). You can use a original BLTouch mount or print one yourself from [Thingiverse](http://www.thingiverse.com). Just search for your printer and "BLTouch" and you are likely to find a fitting one. You also need to print a fitting pen holder from the BLTTouchPenHolder folder. The holders come in different distances and heights. You need to selects the correct distance so that there is nothing to the right or left of the holder and tip of the holder is approximately 4mm above the print surface. There is probably some trial and error involved when figuring out the right versions of holder.
 
-![](Images/bltouchmount.jpg)  
-*pen holder screwed to BLTouch mount*
-
 ![](Images/pen_x.jpg)  
 *clearance needed along the X axis*
 
@@ -55,6 +52,9 @@ Make sure the pen can slide in and out of the holder easily. If not you may need
 
 ### For other BLTouch compatible printers
 In case you don´t have an Ender 3 you need to mount the pen arm using a BLTouch mount. After mounting the BLTouch mount you can screw on the arm from the top as shown in the picture.
+
+![](Images/bltouchmount.jpg)  
+*pen holder screwed to BLTouch mount*
 
 ## Mounting the pen rack
 The pen rack needs to be mounted to the upper t-slot profile of your printer. 
